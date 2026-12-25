@@ -14,8 +14,6 @@ This library impletements **ISO/IEC 9945**:
 <!--
 - **ERE** -- Extended Regular Expression
 - **ARE** -- Advanced Regular Expression
-
-> ![NOTE]
-> To use **ERE**, you should declare `CXRE_WANT_ERE`  previous including.
-> To use **ARE**, you should declare `CXRE_WANT_ARE` previous including.
 -->
+
+<!-- See `docs/` for more details. -->
