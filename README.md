@@ -2,8 +2,8 @@
 
 This library used **C++** to implement a **regex engine**.
 
-> [!IMPORTANT]
-> This library is **in development**.
+> [!WARNING]
+> This library is **in development**.  
 > Please don't use it now.
 
 This library is header-only.
